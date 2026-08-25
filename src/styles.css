@@ -16,7 +16,7 @@ html {
   --color-gray-700: hsl(0deg 0% 75%);
   --color-gray-900: hsl(0deg 0% 90%);
 
-  --color-background: hsl(210deg 100% 50%);
+  --color-background: hsl(210deg 45% 88%);
   --color-text: hsl(0deg 0% 10%);
 
   background: var(--color-background);
